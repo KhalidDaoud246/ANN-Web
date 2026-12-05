@@ -1,0 +1,1217 @@
+{
+  "sources": {
+    "ANN": "ANN.pdf",
+    "exam": "exams.pdf"
+  },
+  "reviewedPages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "versionCounts": {
+    "typed": 40,
+    "original": 40
+  },
+  "issues": [
+    {
+      "id": "version-integrity",
+      "severity": "high",
+      "refs": [
+        "T1.5",
+        "T1.6",
+        "T1.8",
+        "T1.10",
+        "T2.25",
+        "T2.28"
+      ],
+      "detail": "Typed p1–5 and original scan p6–7 are materially different question sets, not a faithful retype. Keep refs and question variants distinct."
+    },
+    {
+      "id": "missing-ann-chapters",
+      "severity": "coverage",
+      "refs": [
+        "T1.9",
+        "T1.10",
+        "T2.26",
+        "T2.29",
+        "T2.30",
+        "O1.9",
+        "O1.10",
+        "O2.29",
+        "O2.30"
+      ],
+      "detail": "ART/SOM detailed explanations absent from supplied ANN, though contents lists them. Root adds clearly labeled, sourced supplement."
+    },
+    {
+      "id": "no-official-key",
+      "severity": "source",
+      "refs": [],
+      "detail": "Handwritten circles/marks on scans are not an official answer key. Answers independently derived."
+    },
+    {
+      "id": "mock-balance",
+      "severity": "design",
+      "refs": [],
+      "detail": "The supplied model uses Q1 10 numerical items at 2.5 marks plus Q2 30 mostly conceptual items at 1.5 marks, totaling 70 over 120 minutes. A source-inspired mock may preserve this ratio; one Q2 item is numerical."
+    },
+    {
+      "id": "bank-labels-reviewed",
+      "severity": "verified",
+      "refs": [
+        "u6-q11",
+        "u6-q19",
+        "u7-q10",
+        "u7-q20"
+      ],
+      "detail": "Unit6/7 bank explicitly marks adapted when supplying omitted epsilon, class labels or prior sequence. Direct original-scan None-of-previous Maxnet item retained with correct distinct options."
+    }
+  ],
+  "items": [
+    {
+      "id": "T1.1",
+      "version": "typed",
+      "pdfPage": 1,
+      "question": "Q1.1",
+      "unit": [
+        2
+      ],
+      "concept": "Weighted net; bias versus threshold",
+      "expected": "−0.2 only if w0=.3 is a subtracted threshold / x0=−1",
+      "caveat": "If w0 is additive bias with x0=1, net=.3+.5−.4=.4, absent from options. State convention; use adapted label when making it explicit.",
+      "related": [
+        "O1.1: same gate/bias concept, different gate and numbers"
+      ]
+    },
+    {
+      "id": "T1.2",
+      "version": "typed",
+      "pdfPage": 1,
+      "question": "Q1.2",
+      "unit": [
+        3
+      ],
+      "concept": "Perceptron update η(d−O)x",
+      "expected": "(.4,−1.1,−.6)",
+      "caveat": "Net=.2, O=+1, d=−1. Uncertain unused training rows do not affect this specified update.",
+      "related": [
+        "O1.2: different initial vector and iteration"
+      ]
+    },
+    {
+      "id": "T1.3",
+      "version": "typed",
+      "pdfPage": 1,
+      "question": "Q1.3",
+      "unit": [
+        4
+      ],
+      "concept": "Sequential Adaline update; iteration indexing",
+      "expected": "Intended w3=(1.104,.016,−.016)",
+      "caveat": "From w1=(.4,−.4,.4), must first present x2 then x1 to reach w3. A single immediate x1 update gives (.32,−.32,.32), absent from options.",
+      "related": [
+        "T2.6: w2 in the same sequence",
+        "O1.3: first step from zero"
+      ]
+    },
+    {
+      "id": "T1.4",
+      "version": "typed",
+      "pdfPage": 1,
+      "question": "Q1.4",
+      "unit": [
+        5
+      ],
+      "concept": "Forward pass; residual versus output delta",
+      "expected": "With x=.3: O=.689351, d−O=−.189351, delta=−.0405488",
+      "caveat": "Input .3 flagged uncertain; course/original input .35. Sigmoid and zero omitted biases assumed. “Output error” could mean residual or delta. Source rounds intermediates; −.0406 is a rounded delta, not residual.",
+      "related": [
+        "O1.4: asks top hidden output, with x=.35"
+      ]
+    },
+    {
+      "id": "T1.5",
+      "version": "typed",
+      "pdfPage": 1,
+      "question": "Q1.5",
+      "unit": [
+        6
+      ],
+      "concept": "Negative Hamming distance for P3",
+      "expected": "−2",
+      "caveat": "Course w=p/2 and bias=−n/2 convention.",
+      "related": [
+        "O1.5: asks P1 instead, answer −4"
+      ]
+    },
+    {
+      "id": "T1.6",
+      "version": "typed",
+      "pdfPage": 2,
+      "question": "Q1.6",
+      "unit": [
+        6
+      ],
+      "concept": "Synchronous Maxnet first iteration, component starting at 2",
+      "expected": "0 if ε=.2, θ=1",
+      "caveat": "ε omitted in question; supplied from ANN p213. Original scan asks about component 4.7, not 2. Add assumptions and label adapted.",
+      "related": [
+        "O1.6: changed requested component"
+      ]
+    },
+    {
+      "id": "T1.7",
+      "version": "typed",
+      "pdfPage": 2,
+      "question": "Q1.7",
+      "unit": [
+        7
+      ],
+      "concept": "Competitive winner update",
+      "expected": "w3=(1.05,1.35,1.4)",
+      "caveat": "Initial squared distances 4.06,4.37,1.14; no class labels needed.",
+      "related": [
+        "O1.7: same numerical question"
+      ]
+    },
+    {
+      "id": "T1.8",
+      "version": "typed",
+      "pdfPage": 2,
+      "question": "Q1.8",
+      "unit": [
+        7
+      ],
+      "concept": "LVQ wrong-class winner repulsion for zero input",
+      "expected": "(.3,1.05,.45) using source labels",
+      "caveat": "Question omits sample/prototype class labels and prior presentation sequence; w1 remains unchanged after source i1. Supply labels from ANN pp245–246 and mark adapted. Index W1(1) inconsistent with zero being second source presentation.",
+      "related": [
+        "O1.8: asks w3 for first input i1 instead"
+      ]
+    },
+    {
+      "id": "T1.9",
+      "version": "typed",
+      "pdfPage": 2,
+      "question": "Q1.9",
+      "unit": [
+        "supplement"
+      ],
+      "concept": "ART1 bottom-up weight normalization",
+      "expected": "Input/(.5+3), the option with nonzeros in positions 1,2,7",
+      "caveat": "ART1 variant, learning state, normalization parameter L=2 and full template update assumed; not given in ANN detailed slides. Explain as a supplemental course-style convention, not universal ART formula.",
+      "related": [
+        "O1.9: same numerical structure"
+      ]
+    },
+    {
+      "id": "T1.10",
+      "version": "typed",
+      "pdfPage": 2,
+      "question": "Q1.10",
+      "unit": [
+        "supplement"
+      ],
+      "concept": "SOM neighborhood and nearest prototype",
+      "expected": "wC unchanged if one-hop neighborhood centered on winner B",
+      "caveat": "Winner B. Graph A–B,A–C means C is two hops from B. Neighborhood radius/weights unspecified: C may change under larger/nonzero neighborhood. Typed requests C; original asks B.",
+      "related": [
+        "O1.10: requests B, halves to (.05,.05,.45)"
+      ]
+    },
+    {
+      "id": "T2.1",
+      "version": "typed",
+      "pdfPage": 3,
+      "question": "Q2.1",
+      "unit": [
+        1
+      ],
+      "concept": "Hebbian strengthening",
+      "expected": "Increase",
+      "caveat": "Hebbian statement is an exam bridge; biological learning principle, not a universal rule for all synapses.",
+      "related": []
+    },
+    {
+      "id": "T2.2",
+      "version": "typed",
+      "pdfPage": 3,
+      "question": "Q2.2",
+      "unit": [
+        2,
+        3
+      ],
+      "concept": "Perceptron convergence wording",
+      "expected": "Small (course wording)",
+      "caveat": "Classical separable perceptron convergence does not generally require an arbitrarily small positive rate; distinguish slide wording from stronger mathematical theorem.",
+      "related": []
+    },
+    {
+      "id": "T2.3",
+      "version": "typed",
+      "pdfPage": 3,
+      "question": "Q2.3",
+      "unit": [
+        4
+      ],
+      "concept": "Apple-orange single-neuron classification",
+      "expected": "Orange",
+      "caveat": "Uses source classifier based on texture, W=(0,−1,0), bias=0; not merely prototype identity.",
+      "related": [
+        "O2.10: asks apple prototype instead"
+      ]
+    },
+    {
+      "id": "T2.4",
+      "version": "typed",
+      "pdfPage": 3,
+      "question": "Q2.4",
+      "unit": [
+        5
+      ],
+      "concept": "Backpropagation extends MSE to hidden layers",
+      "expected": "Backpropagation",
+      "caveat": "",
+      "related": []
+    },
+    {
+      "id": "T2.5",
+      "version": "typed",
+      "pdfPage": 3,
+      "question": "Q2.5",
+      "unit": [
+        3,
+        4
+      ],
+      "concept": "XOR/XNOR linear nonseparability",
+      "expected": "XOR",
+      "caveat": "Includes its negation XNOR. All other two-input Boolean functions are separable.",
+      "related": []
+    },
+    {
+      "id": "T2.6",
+      "version": "typed",
+      "pdfPage": 3,
+      "question": "Q2.6",
+      "unit": [
+        4
+      ],
+      "concept": "Adaline second update from zero",
+      "expected": "(.96,.16,−.16)",
+      "caveat": "Present x1 then x2 in listed order; some distractors are marked uncertain.",
+      "related": [
+        "T1.3: later step",
+        "O1.3: first step"
+      ]
+    },
+    {
+      "id": "T2.7",
+      "version": "typed",
+      "pdfPage": 3,
+      "question": "Q2.7",
+      "unit": [
+        3,
+        5
+      ],
+      "concept": "Layer-size notation 7–5–6–4",
+      "expected": "5",
+      "caveat": "First number is input size; next is first hidden layer.",
+      "related": []
+    },
+    {
+      "id": "T2.8",
+      "version": "typed",
+      "pdfPage": 3,
+      "question": "Q2.8",
+      "unit": [
+        6
+      ],
+      "concept": "Competitive self-excitation and inhibition",
+      "expected": "Competitive",
+      "caveat": "",
+      "related": []
+    },
+    {
+      "id": "T2.9",
+      "version": "typed",
+      "pdfPage": 3,
+      "question": "Q2.9",
+      "unit": [
+        3,
+        5
+      ],
+      "concept": "Input layer passes values",
+      "expected": "Input",
+      "caveat": "No weighted-sum/activation computation in the input layer of this course model.",
+      "related": []
+    },
+    {
+      "id": "T2.10",
+      "version": "typed",
+      "pdfPage": 3,
+      "question": "Q2.10",
+      "unit": [
+        4
+      ],
+      "concept": "Adaline minimizes squared error for nonseparable data",
+      "expected": "Adaline",
+      "caveat": "“Best” means least-squares objective, not necessarily minimum classification-error count.",
+      "related": [
+        "O2.15: same concept"
+      ]
+    },
+    {
+      "id": "T2.11",
+      "version": "typed",
+      "pdfPage": 4,
+      "question": "Q2.11",
+      "unit": [
+        1,
+        6
+      ],
+      "concept": "T-shirt-size grouping task",
+      "expected": "Clustering",
+      "caveat": "",
+      "related": []
+    },
+    {
+      "id": "T2.12",
+      "version": "typed",
+      "pdfPage": 4,
+      "question": "Q2.12",
+      "unit": [
+        1,
+        5
+      ],
+      "concept": "Prediction as temporal function approximation",
+      "expected": "Function approximation",
+      "caveat": "Task terminology bridge from exam.",
+      "related": []
+    },
+    {
+      "id": "T2.13",
+      "version": "typed",
+      "pdfPage": 4,
+      "question": "Q2.13",
+      "unit": [
+        3
+      ],
+      "concept": "Single-neuron perceptron binary categories",
+      "expected": "Two",
+      "caveat": "",
+      "related": []
+    },
+    {
+      "id": "T2.14",
+      "version": "typed",
+      "pdfPage": 4,
+      "question": "Q2.14",
+      "unit": [
+        3
+      ],
+      "concept": "Linear boundary for 4-D inputs",
+      "expected": "Hyperplane",
+      "caveat": "Boundary has dimension 3 in a 4-D input space.",
+      "related": [
+        "O2.13: 5-D variant"
+      ]
+    },
+    {
+      "id": "T2.15",
+      "version": "typed",
+      "pdfPage": 4,
+      "question": "Q2.15",
+      "unit": [
+        3
+      ],
+      "concept": "Separable classification by perceptron",
+      "expected": "Perceptron",
+      "caveat": "Usual training assumptions, finite labeled set and convergence conditions.",
+      "related": [
+        "O2.14: misclassification loop condition"
+      ]
+    },
+    {
+      "id": "T2.16",
+      "version": "typed",
+      "pdfPage": 4,
+      "question": "Q2.16",
+      "unit": [
+        5
+      ],
+      "concept": "Backpropagation learning paradigm",
+      "expected": "Supervised",
+      "caveat": "Known inputs and desired outputs.",
+      "related": []
+    },
+    {
+      "id": "T2.17",
+      "version": "typed",
+      "pdfPage": 4,
+      "question": "Q2.17",
+      "unit": [
+        1
+      ],
+      "concept": "Traveling salesman task category",
+      "expected": "Optimization",
+      "caveat": "",
+      "related": []
+    },
+    {
+      "id": "T2.18",
+      "version": "typed",
+      "pdfPage": 4,
+      "question": "Q2.18",
+      "unit": [
+        2,
+        3,
+        5
+      ],
+      "concept": "Dummy constant input absorbs threshold/bias",
+      "expected": "Input",
+      "caveat": "Constant 1 with weight equal to additive bias, or constant −1 for threshold convention.",
+      "related": []
+    },
+    {
+      "id": "T2.19",
+      "version": "typed",
+      "pdfPage": 4,
+      "question": "Q2.19",
+      "unit": [
+        1,
+        6
+      ],
+      "concept": "Known classes and labeled samples",
+      "expected": "Classification",
+      "caveat": "",
+      "related": []
+    },
+    {
+      "id": "T2.20",
+      "version": "typed",
+      "pdfPage": 4,
+      "question": "Q2.20",
+      "unit": [
+        7
+      ],
+      "concept": "Winner is nearest prototype",
+      "expected": "First",
+      "caveat": "Given distances or squared distances have the same minimum.",
+      "related": [
+        "T1.7: same algorithm example"
+      ]
+    },
+    {
+      "id": "T2.21",
+      "version": "typed",
+      "pdfPage": 5,
+      "question": "Q2.21",
+      "unit": [
+        3,
+        4,
+        5
+      ],
+      "concept": "Solving XOR needs nonlinear multilayer capacity",
+      "expected": "A hidden nonlinear layer is sufficient; sigmoid alone is insufficient",
+      "caveat": "Options are logically nonexclusive: adding a hidden layer can suffice, and “both” also includes that valid change. Use adapted, unambiguous wording.",
+      "related": []
+    },
+    {
+      "id": "T2.22",
+      "version": "typed",
+      "pdfPage": 5,
+      "question": "Q2.22",
+      "unit": [
+        7
+      ],
+      "concept": "Stable sample-to-prototype assignments",
+      "expected": "Same",
+      "caveat": "Weights being fixed is a stronger condition than assignments being stable; fixed positive η may preserve a cycle.",
+      "related": [
+        "ANN p256: distinction explained"
+      ]
+    },
+    {
+      "id": "T2.23",
+      "version": "typed",
+      "pdfPage": 5,
+      "question": "Q2.23",
+      "unit": [
+        5
+      ],
+      "concept": "Backpropagation feedforward architecture",
+      "expected": "Backpropagation is intended by source sentence",
+      "caveat": "Hamming is also a feedforward architecture and is listed as a distractor. Broad wording is not exclusive. Specify “training algorithm described for multilayer differentiable networks” if adapting.",
+      "related": [
+        "O2.17: different option set"
+      ]
+    },
+    {
+      "id": "T2.24",
+      "version": "typed",
+      "pdfPage": 5,
+      "question": "Q2.24",
+      "unit": [
+        5
+      ],
+      "concept": "Sigmoid at hidden and output nodes",
+      "expected": "Both",
+      "caveat": "This refers to the specific sigmoid-based algorithm in the lecture, not every modern backprop network.",
+      "related": []
+    },
+    {
+      "id": "T2.25",
+      "version": "typed",
+      "pdfPage": 5,
+      "question": "Q2.25",
+      "unit": [
+        6
+      ],
+      "concept": "Maxnet recurrent one-layer competition",
+      "expected": "Maxnet",
+      "caveat": "",
+      "related": [
+        "O2.25: Maxnet omitted, hence None"
+      ]
+    },
+    {
+      "id": "T2.26",
+      "version": "typed",
+      "pdfPage": 5,
+      "question": "Q2.26",
+      "unit": [
+        "supplement"
+      ],
+      "concept": "ART learning paradigm",
+      "expected": "Unsupervised",
+      "caveat": "ART1/basic ART, not supervised ARTMAP variants.",
+      "related": []
+    },
+    {
+      "id": "T2.27",
+      "version": "typed",
+      "pdfPage": 5,
+      "question": "Q2.27",
+      "unit": [
+        7
+      ],
+      "concept": "Competitive update sign",
+      "expected": "η(t)(i−w)",
+      "caveat": "",
+      "related": [
+        "O2.27: same rule"
+      ]
+    },
+    {
+      "id": "T2.28",
+      "version": "typed",
+      "pdfPage": 5,
+      "question": "Q2.28",
+      "unit": [
+        7
+      ],
+      "concept": "LVQ rule relative to simple competitive learning",
+      "expected": "Source comparison is simple competitive learning, absent from typed options",
+      "caveat": "Typed options ART/SOM/Hamming/None differ from the source sentence. Do not assert SOM solely from wording; original clear question has LVQ as answer.",
+      "related": [
+        "O2.28: changed question direction/options"
+      ]
+    },
+    {
+      "id": "T2.29",
+      "version": "typed",
+      "pdfPage": 5,
+      "question": "Q2.29",
+      "unit": [
+        "supplement"
+      ],
+      "concept": "ART vigilance",
+      "expected": "Vigilance",
+      "caveat": "Not learning rate; higher threshold requires closer matches.",
+      "related": []
+    },
+    {
+      "id": "T2.30",
+      "version": "typed",
+      "pdfPage": 5,
+      "question": "Q2.30",
+      "unit": [
+        "supplement"
+      ],
+      "concept": "SOM topological organization",
+      "expected": "SOM",
+      "caveat": "",
+      "related": [
+        "O2.30: prototype interpretation instead"
+      ]
+    },
+    {
+      "id": "O1.1",
+      "version": "original",
+      "pdfPage": 6,
+      "question": "Q1.1",
+      "unit": [
+        2
+      ],
+      "concept": "AND gate additive bias",
+      "expected": "w0=−1.5 for binary inputs and w1=w2=1",
+      "caveat": "Assumes dummy input x0=1, so net=x1+x2−1.5.",
+      "related": [
+        "T1.1: different AND-NOT numerical problem"
+      ]
+    },
+    {
+      "id": "O1.2",
+      "version": "original",
+      "pdfPage": 6,
+      "question": "Q1.2",
+      "unit": [
+        3
+      ],
+      "concept": "First perceptron update",
+      "expected": "(.8,−1,−.2)",
+      "caveat": "Scan w0=(1,−1,0), x=(1,0,1), target=−1, η=.1. net=1; correction=−.2x. Ignore handwritten answer marks as evidence.",
+      "related": [
+        "T1.2: later/different starting vector"
+      ]
+    },
+    {
+      "id": "O1.3",
+      "version": "original",
+      "pdfPage": 6,
+      "question": "Q1.3",
+      "unit": [
+        4
+      ],
+      "concept": "First Adaline update",
+      "expected": "(.4,−.4,.4)",
+      "caveat": "w0=0, target−1, x=(−1,1,−1), η=.4.",
+      "related": [
+        "T1.3: w3 variant",
+        "T2.6: w2 variant"
+      ]
+    },
+    {
+      "id": "O1.4",
+      "version": "original",
+      "pdfPage": 6,
+      "question": "Q1.4",
+      "unit": [
+        5
+      ],
+      "concept": "Top hidden sigmoid output",
+      "expected": "σ(.35×.1+.9×.8)=σ(.755)=.680267≈.68",
+      "caveat": "Sigmoid/no omitted bias inherited from ANN worked example. It asks output of top neuron, not final error.",
+      "related": [
+        "T1.4: changed input reading/request"
+      ]
+    },
+    {
+      "id": "O1.5",
+      "version": "original",
+      "pdfPage": 6,
+      "question": "Q1.5",
+      "unit": [
+        6
+      ],
+      "concept": "Hamming output of P1",
+      "expected": "−4",
+      "caveat": "P1 differs from input in positions 2–5.",
+      "related": [
+        "T1.5: asks P3, giving −2"
+      ]
+    },
+    {
+      "id": "O1.6",
+      "version": "original",
+      "pdfPage": 6,
+      "question": "Q1.6",
+      "unit": [
+        6
+      ],
+      "concept": "Maxnet output of component initially 4.7",
+      "expected": "2.2 with ε=.2, θ=1",
+      "caveat": "ε not printed; matches ANN p213. Add explicit ε and label adapted in stand-alone bank.",
+      "related": [
+        "T1.6: typed output(2), giving 0"
+      ]
+    },
+    {
+      "id": "O1.7",
+      "version": "original",
+      "pdfPage": 6,
+      "question": "Q1.7",
+      "unit": [
+        7
+      ],
+      "concept": "Competitive w3 first update",
+      "expected": "(1.05,1.35,1.4)",
+      "caveat": "",
+      "related": [
+        "T1.7: same"
+      ]
+    },
+    {
+      "id": "O1.8",
+      "version": "original",
+      "pdfPage": 6,
+      "question": "Q1.8",
+      "unit": [
+        7
+      ],
+      "concept": "LVQ w3 first wrong-class update",
+      "expected": "(.95,.65,.6)",
+      "caveat": "Desired class and prototype labels not printed; source classes from ANN pp245–246 required. Explicitly labeled practice is adapted.",
+      "related": [
+        "T1.8: asks zero-input w1 instead"
+      ]
+    },
+    {
+      "id": "O1.9",
+      "version": "original",
+      "pdfPage": 6,
+      "question": "Q1.9",
+      "unit": [
+        "supplement"
+      ],
+      "concept": "ART1 bottom-up weights",
+      "expected": "Nonzeros 1/3.5 at coordinates 1,2,7",
+      "caveat": "Requires the same ART1 L=2 normalization convention as typed version.",
+      "related": [
+        "T1.9: same"
+      ]
+    },
+    {
+      "id": "O1.10",
+      "version": "original",
+      "pdfPage": 6,
+      "question": "Q1.10",
+      "unit": [
+        "supplement"
+      ],
+      "concept": "SOM winning node update",
+      "expected": "wB=(.05,.05,.45)",
+      "caveat": "B is nearest to zero; usual winner neighborhood coefficient hBB=1, η=.5. Unlike nonwinner C, no radius ambiguity for the winner under that convention.",
+      "related": [
+        "T1.10: requests nonwinner C instead"
+      ]
+    },
+    {
+      "id": "O2.1",
+      "version": "original",
+      "pdfPage": 6,
+      "question": "Q2.1",
+      "unit": [
+        1
+      ],
+      "concept": "ANN resurgence history",
+      "expected": "New techniques and developments in PCs (both)",
+      "caveat": "",
+      "related": []
+    },
+    {
+      "id": "O2.2",
+      "version": "original",
+      "pdfPage": 6,
+      "question": "Q2.2",
+      "unit": [
+        1
+      ],
+      "concept": "Trainable weights define introductory ANN",
+      "expected": "Learning algorithm",
+      "caveat": "",
+      "related": [
+        "ANN pp22–24"
+      ]
+    },
+    {
+      "id": "O2.3",
+      "version": "original",
+      "pdfPage": 6,
+      "question": "Q2.3",
+      "unit": [
+        1
+      ],
+      "concept": "Applications in 2000s–2010s",
+      "expected": "All listed: image recognition, speech recognition, AI",
+      "caveat": "Course history wording, not a claim of first invention dates.",
+      "related": []
+    },
+    {
+      "id": "O2.4",
+      "version": "original",
+      "pdfPage": 6,
+      "question": "Q2.4",
+      "unit": [
+        1
+      ],
+      "concept": "Biology-to-ANN terminology",
+      "expected": "Node output",
+      "caveat": "Firing frequency maps to output; synaptic efficiency maps to weight.",
+      "related": []
+    },
+    {
+      "id": "O2.5",
+      "version": "original",
+      "pdfPage": 7,
+      "question": "Q2.5",
+      "unit": [
+        2
+      ],
+      "concept": "Ramp lower saturation state",
+      "expected": "OFF",
+      "caveat": "f(net)=min(a,b) is lower output saturation. Printed “natural” option is not the lecture state.",
+      "related": []
+    },
+    {
+      "id": "O2.6",
+      "version": "original",
+      "pdfPage": 7,
+      "question": "Q2.6",
+      "unit": [
+        2
+      ],
+      "concept": "Epoch definition",
+      "expected": "Epoch",
+      "caveat": "Whole training set once, not one sample.",
+      "related": []
+    },
+    {
+      "id": "O2.7",
+      "version": "original",
+      "pdfPage": 7,
+      "question": "Q2.7",
+      "unit": [
+        3
+      ],
+      "concept": "Acyclic layered architecture",
+      "expected": "Acyclic",
+      "caveat": "Course defines it as no intra-layer links and forward cross-layer edges; no intra-layer links alone would not rule out inter-layer feedback.",
+      "related": []
+    },
+    {
+      "id": "O2.8",
+      "version": "original",
+      "pdfPage": 7,
+      "question": "Q2.8",
+      "unit": [
+        1
+      ],
+      "concept": "Dinosaur skeleton grouping without labels",
+      "expected": "Unsupervised",
+      "caveat": "Task asks discover whether fragments form same/different species without supplied target classes.",
+      "related": []
+    },
+    {
+      "id": "O2.9",
+      "version": "original",
+      "pdfPage": 7,
+      "question": "Q2.9",
+      "unit": [
+        6
+      ],
+      "concept": "Partition input space into regions",
+      "expected": "Vector quantization",
+      "caveat": "",
+      "related": [
+        "ANN p193"
+      ]
+    },
+    {
+      "id": "O2.10",
+      "version": "original",
+      "pdfPage": 7,
+      "question": "Q2.10",
+      "unit": [
+        4
+      ],
+      "concept": "Prototype apple sensor vector",
+      "expected": "(1,1,−1)",
+      "caveat": "Verified visually ANN p143: round, smooth, light. Orange prototype=(1,−1,−1).",
+      "related": [
+        "T2.3: different nonprototype vector classification"
+      ]
+    },
+    {
+      "id": "O2.11",
+      "version": "original",
+      "pdfPage": 7,
+      "question": "Q2.11",
+      "unit": [
+        1,
+        5
+      ],
+      "concept": "Cardiogram task category",
+      "expected": "Classification (intended)",
+      "caveat": "Wording “cardiogram” alone is underspecified in isolation; interpreting recognition/diagnosis of waveform categories matches exam choices.",
+      "related": []
+    },
+    {
+      "id": "O2.12",
+      "version": "original",
+      "pdfPage": 7,
+      "question": "Q2.12",
+      "unit": [
+        3
+      ],
+      "concept": "Rosenblatt perceptron definition",
+      "expected": "Perceptron",
+      "caveat": "",
+      "related": []
+    },
+    {
+      "id": "O2.13",
+      "version": "original",
+      "pdfPage": 7,
+      "question": "Q2.13",
+      "unit": [
+        3
+      ],
+      "concept": "Separator for 5-D training vectors",
+      "expected": "Hyperplane",
+      "caveat": "",
+      "related": [
+        "T2.14: 4-D variant"
+      ]
+    },
+    {
+      "id": "O2.14",
+      "version": "original",
+      "pdfPage": 7,
+      "question": "Q2.14",
+      "unit": [
+        3
+      ],
+      "concept": "Perceptron repeat-loop condition",
+      "expected": "Misclassified",
+      "caveat": "Continue while any training input is misclassified.",
+      "related": [
+        "T2.15: convergence concept"
+      ]
+    },
+    {
+      "id": "O2.15",
+      "version": "original",
+      "pdfPage": 7,
+      "question": "Q2.15",
+      "unit": [
+        4
+      ],
+      "concept": "Nonseparable least-squares learner",
+      "expected": "Adaline",
+      "caveat": "Best refers to MSE objective.",
+      "related": [
+        "T2.10: same"
+      ]
+    },
+    {
+      "id": "O2.16",
+      "version": "original",
+      "pdfPage": 7,
+      "question": "Q2.16",
+      "unit": [
+        4
+      ],
+      "concept": "Gradient descent update direction",
+      "expected": "Negative gradient",
+      "caveat": "",
+      "related": []
+    },
+    {
+      "id": "O2.17",
+      "version": "original",
+      "pdfPage": 7,
+      "question": "Q2.17",
+      "unit": [
+        5
+      ],
+      "concept": "Feedforward training algorithm",
+      "expected": "Backpropagation",
+      "caveat": "Intended lecture wording. Inference architectures and competitive lateral inhibition must not be conflated.",
+      "related": [
+        "T2.23: typed adds Hamming distractor"
+      ]
+    },
+    {
+      "id": "O2.18",
+      "version": "original",
+      "pdfPage": 7,
+      "question": "Q2.18",
+      "unit": [
+        5
+      ],
+      "concept": "Multilayer capacity needs nonlinearity",
+      "expected": "Nonlinear",
+      "caveat": "Purely linear layers compose to a linear map.",
+      "related": []
+    },
+    {
+      "id": "O2.19",
+      "version": "original",
+      "pdfPage": 7,
+      "question": "Q2.19",
+      "unit": [
+        5
+      ],
+      "concept": "Architecture choice based on complexity",
+      "expected": "Hidden layer",
+      "caveat": "Input/output counts tied to problem representation; hidden capacity chosen for complexity.",
+      "related": []
+    },
+    {
+      "id": "O2.20",
+      "version": "original",
+      "pdfPage": 7,
+      "question": "Q2.20",
+      "unit": [
+        4,
+        5
+      ],
+      "concept": "Error objective property",
+      "expected": "Non-negative",
+      "caveat": "Squared error ≥0. This does not mean signed residual d−O must be nonnegative.",
+      "related": []
+    },
+    {
+      "id": "O2.21",
+      "version": "original",
+      "pdfPage": 7,
+      "question": "Q2.21",
+      "unit": [
+        5
+      ],
+      "concept": "Sigmoid derivative",
+      "expected": "S(x)[1−S(x)]",
+      "caveat": "",
+      "related": []
+    },
+    {
+      "id": "O2.22",
+      "version": "original",
+      "pdfPage": 7,
+      "question": "Q2.22",
+      "unit": [
+        6
+      ],
+      "concept": "Unsupervised learning based on clustering",
+      "expected": "Clustering",
+      "caveat": "Uses phrase “unsupervised classification”; distinguish from supervised classification terminology.",
+      "related": []
+    },
+    {
+      "id": "O2.23",
+      "version": "original",
+      "pdfPage": 7,
+      "question": "Q2.23",
+      "unit": [
+        6
+      ],
+      "concept": "Distance functions in unsupervised networks",
+      "expected": "Distance",
+      "caveat": "",
+      "related": []
+    },
+    {
+      "id": "O2.24",
+      "version": "original",
+      "pdfPage": 7,
+      "question": "Q2.24",
+      "unit": [
+        6
+      ],
+      "concept": "Course Hamming output sign",
+      "expected": "Negative of distance",
+      "caveat": "Meaning additive inverse −H, including 0 for exact match.",
+      "related": []
+    },
+    {
+      "id": "O2.25",
+      "version": "original",
+      "pdfPage": 7,
+      "question": "Q2.25",
+      "unit": [
+        6
+      ],
+      "concept": "Maxnet description with absent option",
+      "expected": "None of the previous",
+      "caveat": "Correct network Maxnet is absent; options are Adaline/Perceptron/SOM/None. Handwritten marks do not repair options.",
+      "related": [
+        "T2.25: typed inserts Maxnet option"
+      ]
+    },
+    {
+      "id": "O2.26",
+      "version": "original",
+      "pdfPage": 7,
+      "question": "Q2.26",
+      "unit": [
+        7
+      ],
+      "concept": "Inhibitory competitive output connections",
+      "expected": "Simple competitive",
+      "caveat": "Intended direct ANN p218 sentence; phrase “as in a Maxnet” supplies the comparison.",
+      "related": []
+    },
+    {
+      "id": "O2.27",
+      "version": "original",
+      "pdfPage": 7,
+      "question": "Q2.27",
+      "unit": [
+        7
+      ],
+      "concept": "Simple competitive weight update",
+      "expected": "η(t)(i−w)",
+      "caveat": "",
+      "related": [
+        "T2.27: same"
+      ]
+    },
+    {
+      "id": "O2.28",
+      "version": "original",
+      "pdfPage": 7,
+      "question": "Q2.28",
+      "unit": [
+        7
+      ],
+      "concept": "LVQ differs from simple competitive rule",
+      "expected": "LVQ",
+      "caveat": "Unambiguous original direction: fill in algorithm name.",
+      "related": [
+        "T2.28: typed reverses wording and changes options"
+      ]
+    },
+    {
+      "id": "O2.29",
+      "version": "original",
+      "pdfPage": 7,
+      "question": "Q2.29",
+      "unit": [
+        "supplement"
+      ],
+      "concept": "ART variable number of clusters",
+      "expected": "ART",
+      "caveat": "Basic ART can recruit categories; finite implementation capacity remains bounded.",
+      "related": []
+    },
+    {
+      "id": "O2.30",
+      "version": "original",
+      "pdfPage": 7,
+      "question": "Q2.30",
+      "unit": [
+        "supplement"
+      ],
+      "concept": "SOM learned prototype interpretation",
+      "expected": "Centroids (course term)",
+      "caveat": "SOM weights are representatives influenced by neighboring units; not guaranteed exact arithmetic cluster means.",
+      "related": [
+        "T2.30: topology concept"
+      ]
+    }
+  ]
+}

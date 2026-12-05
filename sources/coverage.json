@@ -1,0 +1,1468 @@
+[
+  {
+    "page": 1,
+    "covered_by": "administrative/front matter/course map",
+    "unit": 1,
+    "status": "administrative"
+  },
+  {
+    "page": 2,
+    "covered_by": "administrative/front matter/course map",
+    "unit": 1,
+    "status": "administrative"
+  },
+  {
+    "page": 3,
+    "covered_by": "administrative/front matter/course map",
+    "unit": 1,
+    "status": "administrative"
+  },
+  {
+    "page": 4,
+    "covered_by": "administrative/front matter/course map",
+    "unit": 1,
+    "status": "administrative"
+  },
+  {
+    "page": 5,
+    "covered_by": "administrative/front matter/course map",
+    "unit": 1,
+    "status": "administrative"
+  },
+  {
+    "page": 6,
+    "covered_by": "administrative/front matter/course map",
+    "unit": 1,
+    "status": "administrative"
+  },
+  {
+    "page": 7,
+    "covered_by": "administrative/front matter/course map",
+    "unit": 1,
+    "status": "administrative"
+  },
+  {
+    "page": 8,
+    "covered_by": "administrative/front matter/course map",
+    "unit": 1,
+    "status": "administrative"
+  },
+  {
+    "page": 9,
+    "covered_by": "administrative/front matter/course map",
+    "unit": 1,
+    "status": "administrative"
+  },
+  {
+    "page": 10,
+    "covered_by": "administrative/front matter/course map",
+    "unit": 1,
+    "status": "administrative"
+  },
+  {
+    "page": 11,
+    "covered_by": "administrative/front matter/course map",
+    "unit": 1,
+    "status": "administrative"
+  },
+  {
+    "page": 12,
+    "covered_by": "administrative/front matter/course map",
+    "unit": 1,
+    "status": "administrative"
+  },
+  {
+    "page": 13,
+    "covered_by": "administrative/front matter/course map",
+    "unit": 1,
+    "status": "administrative"
+  },
+  {
+    "page": 14,
+    "covered_by": "administrative/front matter/course map",
+    "unit": 1,
+    "status": "administrative"
+  },
+  {
+    "page": 15,
+    "covered_by": "ANN definition, motivation and parallel computation",
+    "unit": 1,
+    "status": "covered"
+  },
+  {
+    "page": 16,
+    "covered_by": "ANN definition, motivation and parallel computation",
+    "unit": 1,
+    "status": "covered"
+  },
+  {
+    "page": 17,
+    "covered_by": "ANN definition, motivation and parallel computation",
+    "unit": 1,
+    "status": "covered"
+  },
+  {
+    "page": 18,
+    "covered_by": "ANN definition, motivation and parallel computation",
+    "unit": 1,
+    "status": "covered"
+  },
+  {
+    "page": 19,
+    "covered_by": "ANN definition, motivation and parallel computation",
+    "unit": 1,
+    "status": "covered"
+  },
+  {
+    "page": 20,
+    "covered_by": "fixed graph, weighted product AND, learning toy rule and OR exercise",
+    "unit": 1,
+    "status": "covered"
+  },
+  {
+    "page": 21,
+    "covered_by": "fixed graph, weighted product AND, learning toy rule and OR exercise",
+    "unit": 1,
+    "status": "covered"
+  },
+  {
+    "page": 22,
+    "covered_by": "fixed graph, weighted product AND, learning toy rule and OR exercise",
+    "unit": 1,
+    "status": "covered"
+  },
+  {
+    "page": 23,
+    "covered_by": "fixed graph, weighted product AND, learning toy rule and OR exercise",
+    "unit": 1,
+    "status": "covered"
+  },
+  {
+    "page": 24,
+    "covered_by": "fixed graph, weighted product AND, learning toy rule and OR exercise",
+    "unit": 1,
+    "status": "covered"
+  },
+  {
+    "page": 25,
+    "covered_by": "fixed graph, weighted product AND, learning toy rule and OR exercise",
+    "unit": 1,
+    "status": "covered"
+  },
+  {
+    "page": 26,
+    "covered_by": "fixed graph, weighted product AND, learning toy rule and OR exercise",
+    "unit": 1,
+    "status": "covered"
+  },
+  {
+    "page": 27,
+    "covered_by": "fixed graph, weighted product AND, learning toy rule and OR exercise",
+    "unit": 1,
+    "status": "covered"
+  },
+  {
+    "page": 28,
+    "covered_by": "history timeline",
+    "unit": 1,
+    "status": "covered"
+  },
+  {
+    "page": 29,
+    "covered_by": "history timeline",
+    "unit": 1,
+    "status": "covered"
+  },
+  {
+    "page": 30,
+    "covered_by": "history timeline",
+    "unit": 1,
+    "status": "covered"
+  },
+  {
+    "page": 31,
+    "covered_by": "history timeline",
+    "unit": 1,
+    "status": "covered"
+  },
+  {
+    "page": 32,
+    "covered_by": "biological anatomy and terminology mapping",
+    "unit": 1,
+    "status": "covered"
+  },
+  {
+    "page": 33,
+    "covered_by": "biological anatomy and terminology mapping",
+    "unit": 1,
+    "status": "covered"
+  },
+  {
+    "page": 34,
+    "covered_by": "biological anatomy and terminology mapping",
+    "unit": 1,
+    "status": "covered"
+  },
+  {
+    "page": 35,
+    "covered_by": "biological anatomy and terminology mapping",
+    "unit": 1,
+    "status": "covered"
+  },
+  {
+    "page": 36,
+    "covered_by": "lecture introduction and biological modeling",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 37,
+    "covered_by": "lecture introduction and biological modeling",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 38,
+    "covered_by": "lecture introduction and biological modeling",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 39,
+    "covered_by": "general and weighted-sum neuron models",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 40,
+    "covered_by": "general and weighted-sum neuron models",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 41,
+    "covered_by": "general and weighted-sum neuron models",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 42,
+    "covered_by": "step, signum, boundary and ON/OFF",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 43,
+    "covered_by": "step, signum, boundary and ON/OFF",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 44,
+    "covered_by": "step, signum, boundary and ON/OFF",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 45,
+    "covered_by": "ramp definition and graph",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 46,
+    "covered_by": "ramp definition and graph",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 47,
+    "covered_by": "ramp definition and graph",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 48,
+    "covered_by": "sigmoid and modified parameters",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 49,
+    "covered_by": "sigmoid and modified parameters",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 50,
+    "covered_by": "sigmoid and modified parameters",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 51,
+    "covered_by": "sigmoid and modified parameters",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 52,
+    "covered_by": "piecewise linear approximation",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 53,
+    "covered_by": "piecewise linear approximation",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 54,
+    "covered_by": "Softmax",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 55,
+    "covered_by": "Softmax",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 56,
+    "covered_by": "Boolean neurons, geometric gates and XOR",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 57,
+    "covered_by": "Boolean neurons, geometric gates and XOR",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 58,
+    "covered_by": "Boolean neurons, geometric gates and XOR",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 59,
+    "covered_by": "Boolean neurons, geometric gates and XOR",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 60,
+    "covered_by": "Boolean neurons, geometric gates and XOR",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 61,
+    "covered_by": "Boolean neurons, geometric gates and XOR",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 62,
+    "covered_by": "training table, constant −1 and correction rule",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 63,
+    "covered_by": "training table, constant −1 and correction rule",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 64,
+    "covered_by": "training table, constant −1 and correction rule",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 65,
+    "covered_by": "epoch,error,target,input,weight,learning rate",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 66,
+    "covered_by": "epoch,error,target,input,weight,learning rate",
+    "unit": 2,
+    "status": "covered"
+  },
+  {
+    "page": 67,
+    "covered_by": "architecture: fully connected,symmetric,roles",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 68,
+    "covered_by": "architecture: fully connected,symmetric,roles",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 69,
+    "covered_by": "architecture: fully connected,symmetric,roles",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 70,
+    "covered_by": "architecture: fully connected,symmetric,roles",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 71,
+    "covered_by": "architecture: fully connected,symmetric,roles",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 72,
+    "covered_by": "architecture: fully connected,symmetric,roles",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 73,
+    "covered_by": "architecture: fully connected,symmetric,roles",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 74,
+    "covered_by": "architecture: fully connected,symmetric,roles",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 75,
+    "covered_by": "layered,acyclic,feedforward and notation",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 76,
+    "covered_by": "layered,acyclic,feedforward and notation",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 77,
+    "covered_by": "layered,acyclic,feedforward and notation",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 78,
+    "covered_by": "layered,acyclic,feedforward and notation",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 79,
+    "covered_by": "layered,acyclic,feedforward and notation",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 80,
+    "covered_by": "layered,acyclic,feedforward and notation",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 81,
+    "covered_by": "layered,acyclic,feedforward and notation",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 82,
+    "covered_by": "perceptron definition,line separator and equivalent weights",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 83,
+    "covered_by": "perceptron definition,line separator and equivalent weights",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 84,
+    "covered_by": "perceptron definition,line separator and equivalent weights",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 85,
+    "covered_by": "perceptron definition,line separator and equivalent weights",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 86,
+    "covered_by": "perceptron definition,line separator and equivalent weights",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 87,
+    "covered_by": "perceptron definition,line separator and equivalent weights",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 88,
+    "covered_by": "perceptron definition,line separator and equivalent weights",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 89,
+    "covered_by": "linear separability,nonseparable diagrams,dimensions and step rule",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 90,
+    "covered_by": "linear separability,nonseparable diagrams,dimensions and step rule",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 91,
+    "covered_by": "linear separability,nonseparable diagrams,dimensions and step rule",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 92,
+    "covered_by": "linear separability,nonseparable diagrams,dimensions and step rule",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 93,
+    "covered_by": "linear separability,nonseparable diagrams,dimensions and step rule",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 94,
+    "covered_by": "linear separability,nonseparable diagrams,dimensions and step rule",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 95,
+    "covered_by": "linear separability,nonseparable diagrams,dimensions and step rule",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 96,
+    "covered_by": "linear separability,nonseparable diagrams,dimensions and step rule",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 97,
+    "covered_by": "training algorithm",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 98,
+    "covered_by": "training algorithm",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 99,
+    "covered_by": "training algorithm",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 100,
+    "covered_by": "training algorithm",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 101,
+    "covered_by": "complete bipolar training example",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 102,
+    "covered_by": "complete bipolar training example",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 103,
+    "covered_by": "complete bipolar training example",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 104,
+    "covered_by": "complete bipolar training example",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 105,
+    "covered_by": "complete bipolar training example",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 106,
+    "covered_by": "binary hardlim example",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 107,
+    "covered_by": "binary hardlim example",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 108,
+    "covered_by": "exercise data and complete solved extension",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 109,
+    "covered_by": "exercise data and complete solved extension",
+    "unit": 3,
+    "status": "covered"
+  },
+  {
+    "page": 110,
+    "unit": 4,
+    "coverage": "Unit introduction",
+    "visual_review": true
+  },
+  {
+    "page": 111,
+    "unit": 4,
+    "coverage": "Perceptron limitations and XOR nonseparability",
+    "visual_review": true
+  },
+  {
+    "page": 112,
+    "unit": 4,
+    "coverage": "Perceptron limitations and XOR nonseparability",
+    "visual_review": true
+  },
+  {
+    "page": 113,
+    "unit": 4,
+    "coverage": "Perceptron limitations and XOR nonseparability",
+    "visual_review": true
+  },
+  {
+    "page": 114,
+    "unit": 4,
+    "coverage": "Perceptron limitations and XOR nonseparability",
+    "visual_review": true
+  },
+  {
+    "page": 115,
+    "unit": 4,
+    "coverage": "Nonlinear hidden-layer XOR construction with all thresholds and outputs",
+    "visual_review": true
+  },
+  {
+    "page": 116,
+    "unit": 4,
+    "coverage": "Nonlinear hidden-layer XOR construction with all thresholds and outputs",
+    "visual_review": true
+  },
+  {
+    "page": 117,
+    "unit": 4,
+    "coverage": "Adaline objective and training diagram",
+    "visual_review": true
+  },
+  {
+    "page": 118,
+    "unit": 4,
+    "coverage": "Adaline objective and training diagram",
+    "visual_review": true
+  },
+  {
+    "page": 119,
+    "unit": 4,
+    "coverage": "Adaline objective and training diagram",
+    "visual_review": true
+  },
+  {
+    "page": 120,
+    "unit": 4,
+    "coverage": "Adaline objective and training diagram",
+    "visual_review": true
+  },
+  {
+    "page": 121,
+    "unit": 4,
+    "coverage": "Adaline objective and training diagram",
+    "visual_review": true
+  },
+  {
+    "page": 122,
+    "unit": 4,
+    "coverage": "Gradient proof, bias convention, online algorithm",
+    "visual_review": true
+  },
+  {
+    "page": 123,
+    "unit": 4,
+    "coverage": "Gradient proof, bias convention, online algorithm",
+    "visual_review": true
+  },
+  {
+    "page": 124,
+    "unit": 4,
+    "coverage": "Gradient proof, bias convention, online algorithm",
+    "visual_review": true
+  },
+  {
+    "page": 125,
+    "unit": 4,
+    "coverage": "Gradient proof, bias convention, online algorithm",
+    "visual_review": true
+  },
+  {
+    "page": 126,
+    "unit": 4,
+    "coverage": "Gradient proof, bias convention, online algorithm",
+    "visual_review": true
+  },
+  {
+    "page": 127,
+    "unit": 4,
+    "coverage": "Stopping criteria",
+    "visual_review": true
+  },
+  {
+    "page": 128,
+    "unit": 4,
+    "coverage": "Four-update worked example and online error convention",
+    "visual_review": true
+  },
+  {
+    "page": 129,
+    "unit": 4,
+    "coverage": "Four-update worked example and online error convention",
+    "visual_review": true
+  },
+  {
+    "page": 130,
+    "unit": 4,
+    "coverage": "Four-update worked example and online error convention",
+    "visual_review": true
+  },
+  {
+    "page": 131,
+    "unit": 4,
+    "coverage": "Four-update worked example and online error convention",
+    "visual_review": true
+  },
+  {
+    "page": 132,
+    "unit": 4,
+    "coverage": "Four-update worked example and online error convention",
+    "visual_review": true
+  },
+  {
+    "page": 133,
+    "unit": 4,
+    "coverage": "Four-update worked example and online error convention",
+    "visual_review": true
+  },
+  {
+    "page": 134,
+    "unit": 4,
+    "coverage": "Two-coordinate exact-fit example",
+    "visual_review": true
+  },
+  {
+    "page": 135,
+    "unit": 4,
+    "coverage": "Three-input regression exercise; eight updates and four epochs",
+    "visual_review": true
+  },
+  {
+    "page": 136,
+    "unit": 4,
+    "coverage": "Three-input regression exercise; eight updates and four epochs",
+    "visual_review": true
+  },
+  {
+    "page": 137,
+    "unit": 4,
+    "coverage": "Three-input regression exercise; eight updates and four epochs",
+    "visual_review": true
+  },
+  {
+    "page": 138,
+    "unit": 4,
+    "coverage": "Fruit system, sensor code, prototypes",
+    "visual_review": true
+  },
+  {
+    "page": 139,
+    "unit": 4,
+    "coverage": "Fruit system, sensor code, prototypes",
+    "visual_review": true
+  },
+  {
+    "page": 140,
+    "unit": 4,
+    "coverage": "Fruit system, sensor code, prototypes",
+    "visual_review": true
+  },
+  {
+    "page": 141,
+    "unit": 4,
+    "coverage": "Fruit system, sensor code, prototypes",
+    "visual_review": true
+  },
+  {
+    "page": 142,
+    "unit": 4,
+    "coverage": "Fruit system, sensor code, prototypes",
+    "visual_review": true
+  },
+  {
+    "page": 143,
+    "unit": 4,
+    "coverage": "Fruit system, sensor code, prototypes",
+    "visual_review": true
+  },
+  {
+    "page": 144,
+    "unit": 4,
+    "coverage": "Fruit system, sensor code, prototypes",
+    "visual_review": true
+  },
+  {
+    "page": 145,
+    "unit": 4,
+    "coverage": "Two-dimensional boundary and bias geometry",
+    "visual_review": true
+  },
+  {
+    "page": 146,
+    "unit": 4,
+    "coverage": "Two-dimensional boundary and bias geometry",
+    "visual_review": true
+  },
+  {
+    "page": 147,
+    "unit": 4,
+    "coverage": "Two-dimensional boundary and bias geometry",
+    "visual_review": true
+  },
+  {
+    "page": 148,
+    "unit": 4,
+    "coverage": "Two-dimensional boundary and bias geometry",
+    "visual_review": true
+  },
+  {
+    "page": 149,
+    "unit": 4,
+    "coverage": "Three-dimensional fruit classifier, tests, imperfect orange, nearest-prototype interpretation",
+    "visual_review": true
+  },
+  {
+    "page": 150,
+    "unit": 4,
+    "coverage": "Three-dimensional fruit classifier, tests, imperfect orange, nearest-prototype interpretation",
+    "visual_review": true
+  },
+  {
+    "page": 151,
+    "unit": 4,
+    "coverage": "Three-dimensional fruit classifier, tests, imperfect orange, nearest-prototype interpretation",
+    "visual_review": true
+  },
+  {
+    "page": 152,
+    "unit": 4,
+    "coverage": "Three-dimensional fruit classifier, tests, imperfect orange, nearest-prototype interpretation",
+    "visual_review": true
+  },
+  {
+    "page": 153,
+    "unit": 4,
+    "coverage": "Three-dimensional fruit classifier, tests, imperfect orange, nearest-prototype interpretation",
+    "visual_review": true
+  },
+  {
+    "page": 154,
+    "unit": 4,
+    "coverage": "Three-dimensional fruit classifier, tests, imperfect orange, nearest-prototype interpretation",
+    "visual_review": true
+  },
+  {
+    "page": 155,
+    "unit": 4,
+    "coverage": "Three-dimensional fruit classifier, tests, imperfect orange, nearest-prototype interpretation",
+    "visual_review": true
+  },
+  {
+    "page": 156,
+    "unit": 5,
+    "coverage": "Backpropagation motivation and applications",
+    "visual_review": true
+  },
+  {
+    "page": 157,
+    "unit": 5,
+    "coverage": "Backpropagation motivation and applications",
+    "visual_review": true
+  },
+  {
+    "page": 158,
+    "unit": 5,
+    "coverage": "Backpropagation motivation and applications",
+    "visual_review": true
+  },
+  {
+    "page": 159,
+    "unit": 5,
+    "coverage": "Backpropagation motivation and applications",
+    "visual_review": true
+  },
+  {
+    "page": 160,
+    "unit": 5,
+    "coverage": "Architecture, layers, weight indexing, dummy inputs",
+    "visual_review": true
+  },
+  {
+    "page": 161,
+    "unit": 5,
+    "coverage": "Architecture, layers, weight indexing, dummy inputs",
+    "visual_review": true
+  },
+  {
+    "page": 162,
+    "unit": 5,
+    "coverage": "Architecture, layers, weight indexing, dummy inputs",
+    "visual_review": true
+  },
+  {
+    "page": 163,
+    "unit": 5,
+    "coverage": "Architecture, layers, weight indexing, dummy inputs",
+    "visual_review": true
+  },
+  {
+    "page": 164,
+    "unit": 5,
+    "coverage": "Sigmoid properties and derivative proof",
+    "visual_review": true
+  },
+  {
+    "page": 165,
+    "unit": 5,
+    "coverage": "Sigmoid properties and derivative proof",
+    "visual_review": true
+  },
+  {
+    "page": 166,
+    "unit": 5,
+    "coverage": "Training targets, losses, signed error, cross-entropy correction",
+    "visual_review": true
+  },
+  {
+    "page": 167,
+    "unit": 5,
+    "coverage": "Training targets, losses, signed error, cross-entropy correction",
+    "visual_review": true
+  },
+  {
+    "page": 168,
+    "unit": 5,
+    "coverage": "Training targets, losses, signed error, cross-entropy correction",
+    "visual_review": true
+  },
+  {
+    "page": 169,
+    "unit": 5,
+    "coverage": "Training targets, losses, signed error, cross-entropy correction",
+    "visual_review": true
+  },
+  {
+    "page": 170,
+    "unit": 5,
+    "coverage": "Training targets, losses, signed error, cross-entropy correction",
+    "visual_review": true
+  },
+  {
+    "page": 171,
+    "unit": 5,
+    "coverage": "Forward pass and inference",
+    "visual_review": true
+  },
+  {
+    "page": 172,
+    "unit": 5,
+    "coverage": "Forward pass and inference",
+    "visual_review": true
+  },
+  {
+    "page": 173,
+    "unit": 5,
+    "coverage": "Forward pass and inference",
+    "visual_review": true
+  },
+  {
+    "page": 174,
+    "unit": 5,
+    "coverage": "Squared-error gradient and output rule",
+    "visual_review": true
+  },
+  {
+    "page": 175,
+    "unit": 5,
+    "coverage": "Squared-error gradient and output rule",
+    "visual_review": true
+  },
+  {
+    "page": 176,
+    "unit": 5,
+    "coverage": "Squared-error gradient and output rule",
+    "visual_review": true
+  },
+  {
+    "page": 177,
+    "unit": 5,
+    "coverage": "Squared-error gradient and output rule",
+    "visual_review": true
+  },
+  {
+    "page": 178,
+    "unit": 5,
+    "coverage": "Hidden chain rule, sum over outputs, complete algorithm",
+    "visual_review": true
+  },
+  {
+    "page": 179,
+    "unit": 5,
+    "coverage": "Hidden chain rule, sum over outputs, complete algorithm",
+    "visual_review": true
+  },
+  {
+    "page": 180,
+    "unit": 5,
+    "coverage": "Hidden chain rule, sum over outputs, complete algorithm",
+    "visual_review": true
+  },
+  {
+    "page": 181,
+    "unit": 5,
+    "coverage": "First source network, full forward/backward calculations",
+    "visual_review": true
+  },
+  {
+    "page": 182,
+    "unit": 5,
+    "coverage": "First source network, full forward/backward calculations",
+    "visual_review": true
+  },
+  {
+    "page": 183,
+    "unit": 5,
+    "coverage": "First source network, full forward/backward calculations",
+    "visual_review": true
+  },
+  {
+    "page": 184,
+    "unit": 5,
+    "coverage": "Second source network; independently completed exercise, blank source solution",
+    "visual_review": true
+  },
+  {
+    "page": 185,
+    "unit": 5,
+    "coverage": "Second source network; independently completed exercise, blank source solution",
+    "visual_review": true
+  },
+  {
+    "page": 186,
+    "unit": 5,
+    "coverage": "Second source network; independently completed exercise, blank source solution",
+    "visual_review": true
+  },
+  {
+    "page": 187,
+    "unit": 6,
+    "coverage": "Unit 6 title/objectives consolidated"
+  },
+  {
+    "page": 188,
+    "unit": 6,
+    "coverage": "Unit 6 title/objectives consolidated"
+  },
+  {
+    "page": 189,
+    "unit": 6,
+    "coverage": "Unsupervised/clustering introduction incl figure-only p190"
+  },
+  {
+    "page": 190,
+    "unit": 6,
+    "coverage": "Unsupervised/clustering introduction incl figure-only p190"
+  },
+  {
+    "page": 191,
+    "unit": 6,
+    "coverage": "Unsupervised/clustering introduction incl figure-only p190"
+  },
+  {
+    "page": 192,
+    "unit": 6,
+    "coverage": "Unsupervised/clustering introduction incl figure-only p190"
+  },
+  {
+    "page": 193,
+    "unit": 6,
+    "coverage": "Tasks and prototype encoding"
+  },
+  {
+    "page": 194,
+    "unit": 6,
+    "coverage": "Tasks and prototype encoding"
+  },
+  {
+    "page": 195,
+    "unit": 6,
+    "coverage": "WTA network types"
+  },
+  {
+    "page": 196,
+    "unit": 6,
+    "coverage": "Hamming definition and examples"
+  },
+  {
+    "page": 197,
+    "unit": 6,
+    "coverage": "Hamming definition and examples"
+  },
+  {
+    "page": 198,
+    "unit": 6,
+    "coverage": "Hamming architecture, weights, output convention"
+  },
+  {
+    "page": 199,
+    "unit": 6,
+    "coverage": "Hamming architecture, weights, output convention"
+  },
+  {
+    "page": 200,
+    "unit": 6,
+    "coverage": "Hamming architecture, weights, output convention"
+  },
+  {
+    "page": 201,
+    "unit": 6,
+    "coverage": "Negative Hamming proof and winner"
+  },
+  {
+    "page": 202,
+    "unit": 6,
+    "coverage": "Negative Hamming proof and winner"
+  },
+  {
+    "page": 203,
+    "unit": 6,
+    "coverage": "Both worked Hamming examples and diagram"
+  },
+  {
+    "page": 204,
+    "unit": 6,
+    "coverage": "Both worked Hamming examples and diagram"
+  },
+  {
+    "page": 205,
+    "unit": 6,
+    "coverage": "Both worked Hamming examples and diagram"
+  },
+  {
+    "page": 206,
+    "unit": 6,
+    "coverage": "Maxnet architecture, activation, synchronous update"
+  },
+  {
+    "page": 207,
+    "unit": 6,
+    "coverage": "Maxnet architecture, activation, synchronous update"
+  },
+  {
+    "page": 208,
+    "unit": 6,
+    "coverage": "Maxnet architecture, activation, synchronous update"
+  },
+  {
+    "page": 209,
+    "unit": 6,
+    "coverage": "Maxnet architecture, activation, synchronous update"
+  },
+  {
+    "page": 210,
+    "unit": 6,
+    "coverage": "Full Maxnet 0.5,0.9,1 example"
+  },
+  {
+    "page": 211,
+    "unit": 6,
+    "coverage": "Full Maxnet 0.5,0.9,1 example"
+  },
+  {
+    "page": 212,
+    "unit": 6,
+    "coverage": "Full Maxnet 0.5,0.9,1 example"
+  },
+  {
+    "page": 213,
+    "unit": 6,
+    "coverage": "Full Maxnet exam-vector iterations"
+  },
+  {
+    "page": 214,
+    "unit": 7,
+    "coverage": "Competitive architecture and prototype role"
+  },
+  {
+    "page": 215,
+    "unit": 7,
+    "coverage": "Competitive architecture and prototype role"
+  },
+  {
+    "page": 216,
+    "unit": 7,
+    "coverage": "Competitive architecture and prototype role"
+  },
+  {
+    "page": 217,
+    "unit": 7,
+    "coverage": "Competitive architecture and prototype role"
+  },
+  {
+    "page": 218,
+    "unit": 7,
+    "coverage": "Competitive architecture and prototype role"
+  },
+  {
+    "page": 219,
+    "unit": 7,
+    "coverage": "Competitive architecture and prototype role"
+  },
+  {
+    "page": 220,
+    "unit": 7,
+    "coverage": "Competitive architecture and prototype role"
+  },
+  {
+    "page": 221,
+    "unit": 7,
+    "coverage": "Competitive distance, algorithm, winner update, stability"
+  },
+  {
+    "page": 222,
+    "unit": 7,
+    "coverage": "Competitive distance, algorithm, winner update, stability"
+  },
+  {
+    "page": 223,
+    "unit": 7,
+    "coverage": "Competitive distance, algorithm, winner update, stability"
+  },
+  {
+    "page": 224,
+    "unit": 7,
+    "coverage": "Competitive distance, algorithm, winner update, stability"
+  },
+  {
+    "page": 225,
+    "unit": 7,
+    "coverage": "Competitive distance, algorithm, winner update, stability"
+  },
+  {
+    "page": 226,
+    "unit": 7,
+    "coverage": "Competitive six-sample two-epoch example, exact tables and rounding/centroid correction"
+  },
+  {
+    "page": 227,
+    "unit": 7,
+    "coverage": "Competitive six-sample two-epoch example, exact tables and rounding/centroid correction"
+  },
+  {
+    "page": 228,
+    "unit": 7,
+    "coverage": "Competitive six-sample two-epoch example, exact tables and rounding/centroid correction"
+  },
+  {
+    "page": 229,
+    "unit": 7,
+    "coverage": "Competitive six-sample two-epoch example, exact tables and rounding/centroid correction"
+  },
+  {
+    "page": 230,
+    "unit": 7,
+    "coverage": "Competitive six-sample two-epoch example, exact tables and rounding/centroid correction"
+  },
+  {
+    "page": 231,
+    "unit": 7,
+    "coverage": "Competitive six-sample two-epoch example, exact tables and rounding/centroid correction"
+  },
+  {
+    "page": 232,
+    "unit": 7,
+    "coverage": "Competitive six-sample two-epoch example, exact tables and rounding/centroid correction"
+  },
+  {
+    "page": 233,
+    "unit": 7,
+    "coverage": "Competitive six-sample two-epoch example, exact tables and rounding/centroid correction"
+  },
+  {
+    "page": 234,
+    "unit": 7,
+    "coverage": "Competitive six-sample two-epoch example, exact tables and rounding/centroid correction"
+  },
+  {
+    "page": 235,
+    "unit": 7,
+    "coverage": "Competitive six-sample two-epoch example, exact tables and rounding/centroid correction"
+  },
+  {
+    "page": 236,
+    "unit": 7,
+    "coverage": "Additional competitive exercise two-epoch matrices"
+  },
+  {
+    "page": 237,
+    "unit": 7,
+    "coverage": "Additional competitive exercise two-epoch matrices"
+  },
+  {
+    "page": 238,
+    "unit": 7,
+    "coverage": "Additional competitive exercise two-epoch matrices"
+  },
+  {
+    "page": 239,
+    "unit": 7,
+    "coverage": "LVQ supervised classification and prototype allocation"
+  },
+  {
+    "page": 240,
+    "unit": 7,
+    "coverage": "LVQ supervised classification and prototype allocation"
+  },
+  {
+    "page": 241,
+    "unit": 7,
+    "coverage": "LVQ1 both update cases, algorithm and learning schedule"
+  },
+  {
+    "page": 242,
+    "unit": 7,
+    "coverage": "LVQ1 both update cases, algorithm and learning schedule"
+  },
+  {
+    "page": 243,
+    "unit": 7,
+    "coverage": "LVQ1 both update cases, algorithm and learning schedule"
+  },
+  {
+    "page": 244,
+    "unit": 7,
+    "coverage": "LVQ1 both update cases, algorithm and learning schedule"
+  },
+  {
+    "page": 245,
+    "unit": 7,
+    "coverage": "LVQ labeled data and complete first epoch"
+  },
+  {
+    "page": 246,
+    "unit": 7,
+    "coverage": "LVQ labeled data and complete first epoch"
+  },
+  {
+    "page": 247,
+    "unit": 7,
+    "coverage": "LVQ labeled data and complete first epoch"
+  },
+  {
+    "page": 248,
+    "unit": 7,
+    "coverage": "LVQ labeled data and complete first epoch"
+  },
+  {
+    "page": 249,
+    "unit": 7,
+    "coverage": "LVQ labeled data and complete first epoch"
+  },
+  {
+    "page": 250,
+    "unit": 7,
+    "coverage": "LVQ labeled data and complete first epoch"
+  },
+  {
+    "page": 251,
+    "unit": 7,
+    "coverage": "LVQ complete epochs 2 and 3"
+  },
+  {
+    "page": 252,
+    "unit": 7,
+    "coverage": "LVQ complete epochs 2 and 3"
+  },
+  {
+    "page": 253,
+    "unit": 7,
+    "coverage": "Ellipsis represents repeated iterations; noted explicitly"
+  },
+  {
+    "page": 254,
+    "unit": 7,
+    "coverage": "LVQ late snapshots t151–162 reproduced with exact-state computation"
+  },
+  {
+    "page": 255,
+    "unit": 7,
+    "coverage": "LVQ late snapshots t151–162 reproduced with exact-state computation"
+  },
+  {
+    "page": 256,
+    "unit": 7,
+    "coverage": "Stable assignments vs approximate convergence and constant-rate caveat"
+  }
+]

@@ -1,0 +1,5 @@
+أطلس الشبكات العصبية / Neural Atlas
+افتح index.html في متصفح حديث. كل الشرح والأسئلة والخطوط وGSAP محفوظة محليًا.
+Open index.html in a modern browser. Everything is bundled, including fonts and GSAP.
+7 units, 129 MCQs, 26 worked examples. Progress is saved in your browser.
+For best browser compatibility, serve the folder with a static HTTP server.
