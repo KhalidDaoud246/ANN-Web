@@ -13,3 +13,55 @@ html[lang=ar][data-theme=light]{--bg:#f2f7f4;--panel:#fff;--soft:#e4eee8;--line:
 @media(max-width:600px){.topbar{gap:10px;padding:0 16px}.controls{gap:7px}.search-wrap{display:none}.main{padding:22px 18px}.hero{grid-template-columns:1fr;gap:0;padding-bottom:26px}.hero h1{font-size:2.7rem}.hero p{font-size:1rem}.neural-art{height:220px;aspect-ratio:auto;max-width:420px;margin:auto;order:2}.hero-actions{margin-top:22px}.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-inline-end:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}.stat strong{font-size:1.5rem}.chapter-grid{grid-template-columns:1fr}.chapter-card{padding:22px}.home-aside{grid-template-columns:1fr}.options{grid-template-columns:1fr}.question-card{padding:21px}.unit-glyph{display:none}.unit-hero{grid-template-columns:1fr}.unit-hero h1{font-size:2.2rem}.tabs .tab{padding:15px 17px}.complete-bar{align-items:start;flex-direction:column}.lab-controls{display:block;padding:22px}.lab-display{padding:18px;min-height:300px}.lab-result{gap:6px}.result-tile{padding:15px 5px}.panel{padding:22px}.footer{flex-direction:column;gap:8px}.search-results{width:88vw}.section-head{margin-top:30px}.max-bars{gap:12px;padding:0 6px}.bit{width:35px;height:42px}html[lang=ar] .topbar{padding:0 18px;height:86px}html[lang=ar] .arabic-mast .brand{font-size:1.1rem;gap:9px}html[lang=ar] .brand small{font-size:.7rem}html[lang=ar] .main{padding:18px}html[lang=ar] .hero{grid-template-columns:1fr;padding-top:25px;gap:0}html[lang=ar] .hero h1{font-size:2.85rem}html[lang=ar] .hero p{font-size:1.05rem}html[lang=ar] .neural-art{height:210px}html[lang=ar] .chapter-card{grid-template-columns:38px 1fr;gap:14px;padding:22px 0}html[lang=ar] .chapter-card .chapter-meta{grid-column:2;flex-direction:row;align-items:center;justify-content:start;gap:20px}html[lang=ar] .home-aside{display:block}html[lang=ar] .tip-card{margin-top:20px}html[lang=ar] .stat{padding:20px}html[lang=ar] .stat strong{font-size:1.8rem}html[lang=ar] .reading-grid{display:block}html[lang=ar] .topic summary{font-size:1.2rem}html[lang=ar] .topic-body{font-size:1.02rem}.lang-btn{padding:9px 11px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 @media print{.sidebar,.topbar,.arabic-nav-mobile,.reading-aside,.footer,.tabs,.complete-bar,.btn,.bookmark{display:none!important}.shell{padding:0}.main{max-width:none;padding:0}.topic{break-inside:avoid}details:not([open])>.topic-body{display:block}body{background:#fff;color:#000}.formula,.callout,.panel,.example-card{background:#fff;border:1px solid #999;color:#000}.unit-hero{display:block}a{color:#000}.topic-body{max-width:none}}
+
+/* Snapshot-based reveal keeps both language layouts stable while the new one spreads. */
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+::view-transition-old(root){z-index:1}
+::view-transition-new(root){z-index:2}
+::view-transition-group(root){animation-duration:0s}
+html.appearance-changing{overflow-x:clip}
+html.appearance-changing [data-action=theme],html.appearance-changing [data-action=language]{pointer-events:none}
+.appearance-curtain{position:fixed;inset:0;z-index:2147483647;pointer-events:all;will-change:clip-path,opacity}
+body{background-image:radial-gradient(ellipse at 75% 0%,color-mix(in srgb,var(--accent) 5%,transparent),transparent 46%);background-attachment:fixed}
+.topbar{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(18px)}
+.icon-btn,.lang-btn{transition:background .25s,border-color .25s,box-shadow .25s,transform .25s}
+.icon-btn:hover,.lang-btn:hover{border-color:var(--accent);box-shadow:0 0 0 5px color-mix(in srgb,var(--accent) 7%,transparent);transform:translateY(-2px)}
+.btn{transition:transform .25s,box-shadow .25s,background .25s;box-shadow:0 5px 18px color-mix(in srgb,var(--accent) 9%,transparent)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 26px color-mix(in srgb,var(--accent) 17%,transparent)}
+.btn:active,.icon-btn:active,.lang-btn:active{transform:scale(.97)}
+.nav-link{transition:background .2s,color .2s,transform .2s}.nav-link:hover{transform:translateX(3px)}
+.chapter-card{transition:border-color .3s,background .3s,box-shadow .3s,transform .3s;overflow:hidden}
+.chapter-card:hover{box-shadow:0 14px 40px color-mix(in srgb,var(--accent) 8%,transparent);background:color-mix(in srgb,var(--panel) 94%,var(--accent))}
+.chapter-symbol{transition:background .3s,transform .3s}.chapter-card:hover .chapter-symbol{transform:rotate(-8deg);background:color-mix(in srgb,var(--accent) 16%,var(--panel))}
+.feature-card{background-image:radial-gradient(circle at 95% 5%,#ffffff60,transparent 65%);box-shadow:0 14px 45px #0001}
+.tip-card,.question-card,.example-card,.lab-display,.lab-controls,.panel{box-shadow:0 6px 30px #00000007}
+.option{transition:border-color .2s,background .2s,transform .2s}.option:not(:disabled):hover{border-color:var(--accent);background:var(--soft);transform:translateY(-2px)}
+.topic summary{transition:color .2s}.topic summary:hover{color:var(--accent)}
+.topic[open]>.topic-body{animation:topic-appear .32s ease-out}
+@keyframes topic-appear{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+.lab-display{background-image:radial-gradient(ellipse at 50% 0%,color-mix(in srgb,var(--accent) 5%,transparent),transparent 70%)}
+.neural-art{filter:drop-shadow(0 0 35px color-mix(in srgb,var(--accent) 9%,transparent))}
+html[lang=ar] .chapter-card{border-radius:12px;border:1px solid var(--line);background:var(--panel);margin-bottom:5px}
+html[lang=ar] .chapter-grid{gap:13px}
+html[lang=ar] .hero{padding-bottom:48px}
+html[lang=ar] .stats{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-top:20px}
+.footer{line-height:1.9}
+@media(max-width:600px){html[lang=ar] .chapter-card{padding:20px 16px}.main{padding-bottom:40px}.hero h1{letter-spacing:-.045em}html[lang=ar] .hero h1{letter-spacing:0}}
+@media(prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}.topic[open]>.topic-body{animation:none}.btn:hover,.option:hover,.nav-link:hover,.chapter-card:hover{transform:none}}
+
+/* Exam language is independent of the explanatory interface language. */
+.question-card[lang=en] h3,.question-card[lang=en] .option{font-family:Manrope,sans-serif;text-align:left;direction:ltr;line-height:1.8}
+.question-card[lang=en] .q-meta,.question-card[lang=en]>.row{font-family:Manrope,sans-serif}
+.question-card[lang=en] .option{font-size:1rem}
+.question-card[lang=en] .answer-box[lang=ar]{font-family:'IBM Plex Sans Arabic',sans-serif;text-align:right;line-height:1.95}
+.study-title{display:flex;flex-direction:column;gap:7px;min-width:0}
+.study-title>bdi{font-family:Manrope,sans-serif;line-height:1.45;letter-spacing:-.025em}
+.study-title-ar{font-size:.78em;font-weight:400;color:var(--muted);line-height:1.8;letter-spacing:0}
+.study-language-note{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-bottom:18px;font-size:.9rem;background:var(--panel);color:var(--muted)}
+.study-language-note>span:first-child{color:var(--accent);font-family:Manrope,sans-serif;font-size:.8rem;font-weight:700}
+.example-question{border-inline-start:3px solid var(--accent);background:var(--soft);padding:20px 22px;border-radius:9px;margin:20px 0;font-family:Manrope,sans-serif;line-height:1.85}
+.example-question p:last-child{margin-bottom:0}.example-question .eyebrow{font:700 .75rem Manrope,sans-serif;letter-spacing:.1em}
+.english-reference{border-top:1px solid var(--line);padding-top:16px;margin-top:18px}.english-reference summary{cursor:pointer;color:var(--accent);font-family:Manrope,sans-serif;font-size:.9rem}
+.english-reference .topic-body{font-family:Manrope,sans-serif;line-height:1.9}
+html[lang=ar] .unit-hero h1{font-size:clamp(1.9rem,3.5vw,3.3rem)}
+@media(max-width:600px){html[lang=ar] .question-card[lang=en] h3{font-size:1.05rem}.study-title-ar{font-size:.8em}.example-question{padding:16px}}
